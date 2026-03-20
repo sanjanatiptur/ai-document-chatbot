@@ -1,0 +1,23 @@
+Retrieval Augmented Generation (RAG) is a technique used to improve the accuracy of large language models.
+
+Large language models such as GPT or Llama are trained on vast amounts of data. However, they do not always have access to the most recent information or to private knowledge sources. Because of this, they may sometimes produce incorrect answers or hallucinations.
+
+RAG solves this problem by retrieving relevant information from external documents before generating a response.
+
+The typical RAG pipeline works in several stages.
+
+First, documents are collected from different sources such as PDFs, text files, web pages, or internal company knowledge bases. These documents are then processed and split into smaller chunks.
+
+Next, each chunk is converted into a vector representation called an embedding. Embeddings capture the semantic meaning of the text so that similar pieces of information have similar vectors.
+
+These embeddings are stored in a vector database such as Chroma, FAISS, or Pinecone.
+
+When a user asks a question, the system converts the question into an embedding and performs a similarity search in the vector database.
+
+The database returns the most relevant chunks of text related to the question.
+
+These chunks are then passed to a language model as context. The language model uses this context to generate an answer grounded in the retrieved information.
+
+This approach significantly improves factual accuracy and allows the system to answer questions based on specific documents.
+
+RAG systems are widely used in enterprise AI applications such as document assistants, research tools, legal analysis systems, and internal knowledge search platforms.

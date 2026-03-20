@@ -1,0 +1,1 @@
+Retrieval Augmented Generation improves LLM accuracy by retrieving relevant information from documents before generating responses.
